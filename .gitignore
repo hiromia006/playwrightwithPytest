@@ -1,0 +1,7 @@
+/.venv/
+/allure-report/
+/allure-results/
+/assets/
+/test_saucedemo.html
+/test_pluging_saucedemo.html
+/report.html
