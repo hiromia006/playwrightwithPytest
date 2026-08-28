@@ -6,3 +6,8 @@ allure-pytest
 # goto terminal and run the following command to install the dependencies
 # pip install -r requirements.txt
 # playwright install
+
+# Run Generate allure report command
+# pytest pytest_one/test_pluging_saucedemo.py --browser firefox --headed --alluredir=allure-results
+# Generate HTML report from Allure json file
+# allure open allure-report
